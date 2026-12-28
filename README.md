@@ -3,6 +3,10 @@
 </div>
 
 # BeeRoute: Stokastik Sürü Zekası Tabanlı Rotalama Çerçevesi
+
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 > **Endüstriyel Sınıf Rotalama Optimizasyonu ve Biyo-Mimetik Algoritmik Referans**
 
 ![Sürüm](https://img.shields.io/badge/Versiyon-2.4.0_%28Enterprise%29-0052cc?style=for-the-badge)
